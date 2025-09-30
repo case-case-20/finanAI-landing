@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FinanAI - Your Junior Advisor in Your Pocket</title>
-    <meta name="description" content="AI-powered financial planning tool for advisors. Create professional retirement plans in minutes.">
+    <title>FinanAI - Stop Building Presentations. Start Closing Clients.</title>
+    <meta name="description" content="Independent advisors close 75% more deals with simple, effective plans. Build yours in 10 minutes, not 5 hours.">
     <style>
         * {
             margin: 0;
@@ -15,7 +15,7 @@
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
             line-height: 1.6;
-            color: #333;
+            color: #1f2937;
         }
 
         .container {
@@ -37,70 +37,157 @@
         .logo {
             font-size: 28px;
             font-weight: bold;
-            color: #2563eb;
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
         }
 
         /* Hero Section */
         .hero {
-            background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
             color: white;
-            padding: 100px 0;
+            padding: 120px 0 100px;
             text-align: center;
         }
 
         .hero h1 {
-            font-size: 48px;
-            margin-bottom: 20px;
+            font-size: 56px;
+            margin-bottom: 24px;
             font-weight: 800;
+            line-height: 1.2;
         }
 
-        .hero p {
-            font-size: 20px;
-            margin-bottom: 40px;
+        .hero .subheadline {
+            font-size: 24px;
+            margin-bottom: 20px;
             opacity: 0.95;
+            font-weight: 400;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero .stat-box {
+            background: rgba(16, 185, 129, 0.2);
+            border: 2px solid #10b981;
+            display: inline-block;
+            padding: 16px 32px;
+            border-radius: 12px;
+            margin: 20px 0 40px;
+        }
+
+        .hero .stat {
+            font-size: 22px;
+            font-weight: 700;
+            color: #10b981;
         }
 
         .cta-button {
             background: white;
-            color: #2563eb;
-            padding: 16px 40px;
-            font-size: 18px;
+            color: #1e3a5f;
+            padding: 20px 50px;
+            font-size: 20px;
             border: none;
-            border-radius: 8px;
+            border-radius: 12px;
             cursor: pointer;
-            font-weight: 600;
-            transition: transform 0.2s, box-shadow 0.2s;
+            font-weight: 700;
+            transition: all 0.3s;
             text-decoration: none;
             display: inline-block;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
         }
 
         .cta-button:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            transform: translateY(-3px);
+            box-shadow: 0 15px 50px rgba(0,0,0,0.4);
+        }
+
+        .cta-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+            margin-top: 40px;
+        }
+
+        .cta-secondary:hover {
+            background: white;
+            color: #1e3a5f;
         }
 
         /* Problem Section */
         .problem-section {
-            padding: 80px 0;
+            padding: 100px 0;
             background: #f9fafb;
         }
 
         .section-title {
             text-align: center;
-            font-size: 36px;
-            margin-bottom: 60px;
+            font-size: 42px;
+            margin-bottom: 20px;
             color: #1f2937;
+            font-weight: 800;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 20px;
+            color: #6b7280;
+            margin-bottom: 60px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cycle-diagram {
+            max-width: 800px;
+            margin: 60px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .cycle-title {
+            text-align: center;
+            font-size: 24px;
+            color: #dc2626;
+            margin-bottom: 30px;
+            font-weight: 700;
+        }
+
+        .cycle-steps {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .cycle-step {
+            text-align: center;
+            flex: 1;
+            min-width: 150px;
+        }
+
+        .cycle-arrow {
+            font-size: 32px;
+            color: #dc2626;
         }
 
         .pain-points {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 40px;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 60px;
         }
 
         .pain-point {
-            text-align: center;
-            padding: 30px;
+            background: white;
+            padding: 40px 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.07);
+            border-left: 4px solid #dc2626;
         }
 
         .pain-point-icon {
@@ -109,18 +196,66 @@
         }
 
         .pain-point h3 {
-            font-size: 24px;
-            margin-bottom: 10px;
+            font-size: 22px;
+            margin-bottom: 12px;
             color: #1f2937;
+            font-weight: 700;
         }
 
         .pain-point p {
             color: #6b7280;
+            font-size: 16px;
+            line-height: 1.6;
         }
 
         /* Solution Section */
         .solution-section {
-            padding: 80px 0;
+            padding: 100px 0;
+            background: white;
+        }
+
+        .how-it-works {
+            max-width: 900px;
+            margin: 60px auto;
+            background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+            padding: 50px;
+            border-radius: 16px;
+        }
+
+        .step {
+            display: flex;
+            align-items: center;
+            margin-bottom: 40px;
+        }
+
+        .step:last-child {
+            margin-bottom: 0;
+        }
+
+        .step-number {
+            background: #1e3a5f;
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: 700;
+            flex-shrink: 0;
+            margin-right: 24px;
+        }
+
+        .step-content h3 {
+            font-size: 22px;
+            margin-bottom: 8px;
+            color: #1f2937;
+        }
+
+        .step-content p {
+            color: #4b5563;
+            font-size: 16px;
         }
 
         .benefits {
@@ -131,47 +266,81 @@
         }
 
         .benefit {
-            padding: 30px;
+            padding: 40px 30px;
             background: white;
-            border-radius: 12px;
+            border-radius: 16px;
             box-shadow: 0 4px 6px rgba(0,0,0,0.07);
-            transition: transform 0.2s;
+            transition: all 0.3s;
+            border: 2px solid transparent;
         }
 
         .benefit:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(30, 58, 95, 0.15);
+            border-color: #1e3a5f;
         }
 
         .benefit-icon {
-            font-size: 40px;
-            margin-bottom: 15px;
+            font-size: 48px;
+            margin-bottom: 20px;
         }
 
         .benefit h3 {
-            font-size: 20px;
-            margin-bottom: 10px;
-            color: #2563eb;
+            font-size: 22px;
+            margin-bottom: 12px;
+            color: #1e3a5f;
+            font-weight: 700;
         }
 
-        /* Founder Benefits */
-        .founder-section {
-            background: linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%);
+        .benefit p {
+            color: #6b7280;
+            line-height: 1.6;
+        }
+
+        /* Stat Highlight */
+        .stat-highlight {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
             color: white;
             padding: 80px 0;
+            text-align: center;
+            margin: 80px 0;
+        }
+
+        .stat-highlight .big-stat {
+            font-size: 72px;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        .stat-highlight p {
+            font-size: 24px;
+            opacity: 0.95;
+        }
+
+        /* Founder Benefits Section */
+        .founder-section {
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            color: white;
+            padding: 100px 0;
             text-align: center;
         }
 
         .benefits-list {
-            max-width: 600px;
-            margin: 40px auto;
+            max-width: 700px;
+            margin: 50px auto;
             text-align: left;
+            background: rgba(255,255,255,0.1);
+            padding: 40px;
+            border-radius: 16px;
+            backdrop-filter: blur(10px);
         }
 
         .benefit-item {
-            padding: 15px 0;
+            padding: 20px;
             font-size: 18px;
             border-bottom: 1px solid rgba(255,255,255,0.2);
+            display: flex;
+            align-items: center;
         }
 
         .benefit-item:last-child {
@@ -180,88 +349,81 @@
 
         .checkmark {
             color: #10b981;
-            margin-right: 10px;
+            margin-right: 16px;
             font-weight: bold;
+            font-size: 24px;
+            flex-shrink: 0;
         }
 
         /* Email Signup Section */
         .signup-section {
-            padding: 80px 0;
+            padding: 100px 0;
             background: #f9fafb;
         }
 
         .signup-form {
-            max-width: 500px;
-            margin: 40px auto;
+            max-width: 550px;
+            margin: 50px auto;
             background: white;
-            padding: 40px;
-            border-radius: 12px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            padding: 50px;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
         }
 
         .form-group {
-            margin-bottom: 20px;
+            margin-bottom: 24px;
         }
 
         .form-group label {
             display: block;
-            margin-bottom: 8px;
+            margin-bottom: 10px;
             font-weight: 600;
             color: #374151;
+            font-size: 16px;
         }
 
         .form-group input,
         .form-group textarea {
             width: 100%;
-            padding: 12px;
+            padding: 14px;
             border: 2px solid #e5e7eb;
-            border-radius: 6px;
+            border-radius: 8px;
             font-size: 16px;
-            transition: border-color 0.2s;
+            transition: all 0.2s;
+            font-family: inherit;
         }
 
         .form-group input:focus,
         .form-group textarea:focus {
             outline: none;
-            border-color: #2563eb;
+            border-color: #1e3a5f;
+            box-shadow: 0 0 0 3px rgba(30, 58, 95, 0.1);
         }
 
         .submit-button {
             width: 100%;
-            background: #2563eb;
+            background: #1e3a5f;
             color: white;
-            padding: 16px;
-            font-size: 18px;
+            padding: 18px;
+            font-size: 20px;
             border: none;
-            border-radius: 8px;
+            border-radius: 10px;
             cursor: pointer;
-            font-weight: 600;
-            transition: background 0.2s;
+            font-weight: 700;
+            transition: all 0.3s;
         }
 
         .submit-button:hover {
-            background: #1e40af;
+            background: #0f172a;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(30, 58, 95, 0.3);
         }
 
         .privacy-note {
             text-align: center;
-            margin-top: 20px;
+            margin-top: 24px;
             font-size: 14px;
             color: #6b7280;
-        }
-
-        /* Footer */
-        footer {
-            background: #1f2937;
-            color: white;
-            padding: 40px 0;
-            text-align: center;
-        }
-
-        footer a {
-            color: #60a5fa;
-            text-decoration: none;
-            margin: 0 15px;
         }
 
         /* Success Message */
@@ -269,24 +431,62 @@
             display: none;
             background: #10b981;
             color: white;
-            padding: 20px;
-            border-radius: 8px;
+            padding: 24px;
+            border-radius: 10px;
             text-align: center;
-            margin-bottom: 20px;
+            margin-bottom: 24px;
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        /* Footer */
+        footer {
+            background: #1f2937;
+            color: white;
+            padding: 50px 0;
+            text-align: center;
+        }
+
+        footer a {
+            color: #60a5fa;
+            text-decoration: none;
+            margin: 0 20px;
+            transition: color 0.2s;
+        }
+
+        footer a:hover {
+            color: #93c5fd;
         }
 
         /* Responsive */
         @media (max-width: 768px) {
             .hero h1 {
-                font-size: 32px;
+                font-size: 36px;
             }
 
-            .hero p {
+            .hero .subheadline {
                 font-size: 18px;
             }
 
             .section-title {
-                font-size: 28px;
+                font-size: 32px;
+            }
+
+            .cycle-steps {
+                flex-direction: column;
+            }
+
+            .cycle-arrow {
+                transform: rotate(90deg);
+                margin: 10px 0;
+            }
+
+            .stat-highlight .big-stat {
+                font-size: 48px;
+            }
+
+            .signup-form {
+                padding: 30px;
             }
         }
     </style>
@@ -302,60 +502,132 @@
     <!-- Hero Section -->
     <section class="hero">
         <div class="container">
-            <h1>Your Junior Advisor.<br>In Your Pocket.</h1>
-            <p>Create professional retirement plans in minutes, not hours.<br>Join the waitlist to be first in line.</p>
-            <a href="#signup" class="cta-button">Get Early Access</a>
+            <h1>Automate Planning.<br>Dominate Prospecting.</h1>
+            <p class="subheadline">You do your best work client-facing, not stuck behind a computer.<br>Turn your meeting notes into professional plans in 10 minutes.</p>
+            <div class="stat-box">
+                <div class="stat">75% close rate with simple, effective plans</div>
+            </div>
+            <br>
+            <a href="#signup" class="cta-button">Join the Waitlist</a>
         </div>
     </section>
 
     <!-- Problem Section -->
     <section class="problem-section">
         <div class="container">
-            <h2 class="section-title">Stop Spending Hours on Financial Plans</h2>
+            <h2 class="section-title">Does Your Business Ebb and Flow Like This?</h2>
+            <p class="section-subtitle">Independent advisors are stuck in an endless loop that kills momentum</p>
+            
+            <div class="cycle-diagram">
+                <div class="cycle-title">🔄 The Endless Cycle</div>
+                <div class="cycle-steps">
+                    <div class="cycle-step">
+                        <div style="font-size: 40px; margin-bottom: 10px;">🎯</div>
+                        <strong>Prospect</strong>
+                    </div>
+                    <div class="cycle-arrow">→</div>
+                    <div class="cycle-step">
+                        <div style="font-size: 40px; margin-bottom: 10px;">💼</div>
+                        <strong>Service Clients</strong>
+                    </div>
+                    <div class="cycle-arrow">→</div>
+                    <div class="cycle-step">
+                        <div style="font-size: 40px; margin-bottom: 10px;">📭</div>
+                        <strong>Empty Pipeline</strong>
+                    </div>
+                    <div class="cycle-arrow">→</div>
+                    <div class="cycle-step">
+                        <div style="font-size: 40px; margin-bottom: 10px;">🔁</div>
+                        <strong>Repeat</strong>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="section-title" style="margin-top: 80px; margin-bottom: 40px;">Do You Get Frustrated With the Below?</h2>
+
             <div class="pain-points">
                 <div class="pain-point">
                     <div class="pain-point-icon">⏰</div>
-                    <h3>5+ Hours Per Client</h3>
-                    <p>Building comprehensive retirement plans takes forever</p>
+                    <h3>5+ Hours Per Plan</h3>
+                    <p>Spending entire afternoons building presentations instead of meeting prospects. Your best work happens with clients, not Excel.</p>
                 </div>
                 <div class="pain-point">
-                    <div class="pain-point-icon">📊</div>
-                    <h3>Tedious Spreadsheets</h3>
-                    <p>Manual Excel work is error-prone and exhausting</p>
+                    <div class="pain-point-icon">📄</div>
+                    <h3>20-Page Information Overload</h3>
+                    <p>Illustration software spits out overwhelming reports that confuse clients and kill deals. Simple wins. Complex loses.</p>
                 </div>
                 <div class="pain-point">
                     <div class="pain-point-icon">💰</div>
-                    <h3>Can't Afford Help</h3>
-                    <p>Junior advisors are expensive and hard to find</p>
+                    <h3>Can't Afford Junior Staff</h3>
+                    <p>You need help with plans, but hiring is expensive and finding good people is nearly impossible. You're stuck doing it all.</p>
+                </div>
+                <div class="pain-point">
+                    <div class="pain-point-icon">📊</div>
+                    <h3>Manual Data Entry Hell</h3>
+                    <p>Taking client notes, then re-entering everything into software. Double work. Double time. Zero sense.</p>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- Stat Highlight -->
+    <section class="stat-highlight">
+        <div class="container">
+            <div class="big-stat">75%</div>
+            <p>Close rate when advisors present simple, effective plans.<br>Complexity kills deals. Clarity closes them.</p>
         </div>
     </section>
 
     <!-- Solution Section -->
     <section class="solution-section">
         <div class="container">
-            <h2 class="section-title">Meet Your AI-Powered Junior Advisor</h2>
+            <h2 class="section-title">Here's How It Actually Works</h2>
+            <p class="section-subtitle">No data entry. No formatting. No 5-hour marathons. Just results.</p>
+
+            <div class="how-it-works">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Type Your Meeting Notes</h3>
+                        <p>Just write naturally, like you always do. "Client is 45, wants to retire at 60, has $200K in RRSPs..."</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>AI Creates The Plan</h3>
+                        <p>Our AI instantly transforms your notes into a professional one-page retirement plan with all the calculations done.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Present & Close</h3>
+                        <p>Walk your client through a clear, simple plan they actually understand. Watch them nod and sign.</p>
+                    </div>
+                </div>
+            </div>
+
             <div class="benefits">
                 <div class="benefit">
                     <div class="benefit-icon">⚡</div>
-                    <h3>Lightning Fast</h3>
-                    <p>Create comprehensive retirement plans in under 10 minutes</p>
+                    <h3>10 Minutes, Not 5 Hours</h3>
+                    <p>Stop spending your afternoons on presentations. Get back to what you do best: building relationships and closing deals.</p>
                 </div>
                 <div class="benefit">
-                    <div class="benefit-icon">🎯</div>
-                    <h3>Accurate Calculations</h3>
-                    <p>AI-powered projections for CPP, OAS, RRSP, and TFSA</p>
+                    <div class="benefit-icon">✍️</div>
+                    <h3>No Data Entry Required</h3>
+                    <p>Type once. AI does the rest. No more re-entering client info into clunky software. Your notes become the plan.</p>
                 </div>
                 <div class="benefit">
-                    <div class="benefit-icon">✨</div>
-                    <h3>Professional Output</h3>
-                    <p>Generate client-ready reports that impress</p>
+                    <div class="benefit-icon">📄</div>
+                    <h3>One Clear Page</h3>
+                    <p>Forget 20-page reports that confuse everyone. One professional page that clients understand and advisors can present with confidence.</p>
                 </div>
                 <div class="benefit">
-                    <div class="benefit-icon">🤖</div>
-                    <h3>Always Available</h3>
-                    <p>24/7 AI assistant that never takes a day off</p>
+                    <div class="benefit-icon">📈</div>
+                    <h3>Scale Your Practice</h3>
+                    <p>Take on more clients without burning out. Break the yo-yo cycle. Keep your pipeline full while serving existing clients.</p>
                 </div>
             </div>
         </div>
@@ -365,19 +637,23 @@
     <section class="founder-section">
         <div class="container">
             <h2 class="section-title">Be a Founding Member</h2>
-            <p style="font-size: 20px; margin-bottom: 20px;">Sign up today and get exclusive benefits</p>
+            <p style="font-size: 22px; margin-bottom: 20px; opacity: 0.95;">Join the waitlist today and shape the future of FinanAI</p>
             <div class="benefits-list">
                 <div class="benefit-item">
-                    <span class="checkmark">✓</span> First to know when we launch
+                    <span class="checkmark">✓</span>
+                    <span><strong>First to launch:</strong> Be notified the moment we go live</span>
                 </div>
                 <div class="benefit-item">
-                    <span class="checkmark">✓</span> Help shape the product - your feedback builds the features
+                    <span class="checkmark">✓</span>
+                    <span><strong>Build with us:</strong> Your feedback directly shapes the features we build</span>
                 </div>
                 <div class="benefit-item">
-                    <span class="checkmark">✓</span> Early access to all new features
+                    <span class="checkmark">✓</span>
+                    <span><strong>Early access:</strong> Get every new feature before everyone else</span>
                 </div>
                 <div class="benefit-item">
-                    <span class="checkmark">✓</span> Founding member pricing (locked in for life)
+                    <span class="checkmark">✓</span>
+                    <span><strong>Founding pricing:</strong> Lock in special rates for life as a founding member</span>
                 </div>
             </div>
             <a href="#signup" class="cta-button">Join the Waitlist</a>
@@ -387,7 +663,8 @@
     <!-- Signup Section -->
     <section class="signup-section" id="signup">
         <div class="container">
-            <h2 class="section-title">Ready to Get Your Time Back?</h2>
+            <h2 class="section-title">Ready to Close More Deals?</h2>
+            <p class="section-subtitle">Join hundreds of independent advisors breaking free from the yo-yo cycle</p>
             <div class="signup-form">
                 <div class="success-message" id="successMessage">
                     🎉 You're in! Check your email for confirmation.
@@ -395,19 +672,19 @@
                 <form id="waitlistForm">
                     <div class="form-group">
                         <label for="name">Full Name</label>
-                        <input type="text" id="name" name="name" required>
+                        <input type="text" id="name" name="name" required placeholder="John Smith">
                     </div>
                     <div class="form-group">
                         <label for="email">Email Address</label>
-                        <input type="email" id="email" name="email" required>
+                        <input type="email" id="email" name="email" required placeholder="john@example.com">
                     </div>
                     <div class="form-group">
                         <label for="challenge">What's your biggest planning challenge? (Optional)</label>
-                        <textarea id="challenge" name="challenge" rows="3"></textarea>
+                        <textarea id="challenge" name="challenge" rows="3" placeholder="e.g., Takes me 5+ hours to build each retirement plan..."></textarea>
                     </div>
                     <button type="submit" class="submit-button">Get Early Access</button>
                 </form>
-                <p class="privacy-note">We respect your privacy. Unsubscribe anytime.</p>
+                <p class="privacy-note">We respect your privacy. Unsubscribe anytime. No spam, ever.</p>
             </div>
         </div>
     </section>
@@ -415,11 +692,11 @@
     <!-- Footer -->
     <footer>
         <div class="container">
-            <p>&copy; 2025 FinanAI. All rights reserved.</p>
-            <div style="margin-top: 15px;">
+            <p style="font-size: 16px; margin-bottom: 20px;">&copy; 2025 FinanAI. Built by advisors, for advisors.</p>
+            <div>
                 <a href="#">Privacy Policy</a>
                 <a href="#">Terms of Service</a>
-                <a href="mailto:hello@finanai.com">Contact</a>
+                <a href="mailto:hello@finanai.com">Contact Us</a>
             </div>
         </div>
     </footer>
@@ -433,10 +710,11 @@
             const formData = {
                 name: document.getElementById('name').value,
                 email: document.getElementById('email').value,
-                challenge: document.getElementById('challenge').value
+                challenge: document.getElementById('challenge').value,
+                timestamp: new Date().toISOString()
             };
 
-            // For now, just log to console (you'll integrate with email service later)
+            // Log to console (integrate with email service later)
             console.log('Waitlist signup:', formData);
 
             // Show success message
@@ -446,25 +724,51 @@
             this.reset();
 
             // Scroll to success message
-            document.getElementById('successMessage').scrollIntoView({ behavior: 'smooth' });
+            document.getElementById('successMessage').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 
-            // TODO: Integrate with your email service (Mailchimp, ConvertKit, etc.)
-            // Example for future:
-            // fetch('YOUR_EMAIL_SERVICE_ENDPOINT', {
-            //     method: 'POST',
-            //     body: JSON.stringify(formData)
-            // });
+            // TODO: Integrate with email service
+            // Example endpoints:
+            // - Mailchimp API
+            // - ConvertKit API
+            // - Google Sheets API
+            // - Custom backend
         });
 
-        // Smooth scroll for CTA buttons
+        // Smooth scroll for anchor links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 e.preventDefault();
                 const target = document.querySelector(this.getAttribute('href'));
                 if (target) {
-                    target.scrollIntoView({ behavior: 'smooth' });
+                    target.scrollIntoView({ 
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
                 }
             });
+        });
+
+        // Optional: Add subtle scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation
+        document.querySelectorAll('.pain-point, .benefit, .step').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'all 0.6s ease-out';
+            observer.observe(el);
         });
     </script>
 </body>
